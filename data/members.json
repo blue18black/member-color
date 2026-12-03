@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:34:33.907Z",
+  "updatedAt": "2026-12-03T20:51:40.165Z",
   "theme": {
     "primary": "#0080cb",
     "secondary": null
@@ -276,7 +276,7 @@
       "id": "tsubaki",
       "slug": "tsubakifactory",
       "name": "つばきファクトリー",
-      "image": "images/auto/group_tsubaki.webp?v=dc7e8163",
+      "image": "images/auto/group_tsubaki.webp?v=b617f649",
       "colors": {
         "primary": "#ef93bb",
         "secondary": "#fde7f1"
@@ -287,70 +287,70 @@
           "name": "谷本安美",
           "color": "ライトパープル",
           "code": "#c1a7e2",
-          "image": "images/auto/tsubaki_ami_tanimoto.webp?v=823ea39b"
+          "image": "images/auto/tsubaki_ami_tanimoto.webp?v=d5580d1f"
         },
         {
           "id": "mizuho_ono",
           "name": "小野瑞歩",
           "color": "エメラルドグリーン",
           "code": "#00b2a9",
-          "image": "images/auto/tsubaki_mizuho_ono.webp?v=e6af25e7"
+          "image": "images/auto/tsubaki_mizuho_ono.webp?v=e36d7836"
         },
         {
           "id": "saori_onoda",
           "name": "小野田紗栞",
           "color": "ピーチ",
           "code": "#f99fc9",
-          "image": "images/auto/tsubaki_saori_onoda.webp?v=6713559b"
+          "image": "images/auto/tsubaki_saori_onoda.webp?v=846ade9a"
         },
         {
           "id": "yuumi_kasai",
           "name": "河西結心",
           "color": "パープル",
           "code": "#582c83",
-          "image": "images/auto/tsubaki_yuumi_kasai.webp?v=ae2cb8ac"
+          "image": "images/auto/tsubaki_yuumi_kasai.webp?v=15870e85"
         },
         {
           "id": "marine_fukuda",
           "name": "福田真琳",
           "color": "ロイヤルブルー",
           "code": "#0033a0",
-          "image": "images/auto/tsubaki_marine_fukuda.webp?v=803213e1"
+          "image": "images/auto/tsubaki_marine_fukuda.webp?v=09042b3b"
         },
         {
           "id": "runo_yofu",
           "name": "豫風瑠乃",
           "color": "マスタード",
           "code": "#ffcd00",
-          "image": "images/auto/tsubaki_runo_yofu.webp?v=cd99c4ee"
+          "image": "images/auto/tsubaki_runo_yofu.webp?v=d9f303da"
         },
         {
           "id": "mihane_ishii",
           "name": "石井泉羽",
           "color": "ホワイト",
           "code": "#ffffff",
-          "image": "images/auto/tsubaki_mihane_ishii.webp?v=72995dce"
+          "image": "images/auto/tsubaki_mihane_ishii.webp?v=5d2eeaa7"
         },
         {
           "id": "yuu_murata",
           "name": "村田結生",
           "color": "ライトピンク",
           "code": "#f2d4d7",
-          "image": "images/auto/tsubaki_yuu_murata.webp?v=b689cb17"
+          "image": "images/auto/tsubaki_yuu_murata.webp?v=c0946de7"
         },
         {
           "id": "fuka_doi",
           "name": "土居楓奏",
           "color": "ブライトグリーン",
           "code": "#00b140",
-          "image": "images/auto/tsubaki_fuka_doi.webp?v=29b54a86"
+          "image": "images/auto/tsubaki_fuka_doi.webp?v=53e69f81"
         },
         {
           "id": "itsuki_nishimura",
           "name": "西村乙輝",
           "color": "イエロー",
           "code": "#f7ea48",
-          "image": "images/auto/tsubaki_itsuki_nishimura.webp?v=cfe1dea1"
+          "image": "images/auto/tsubaki_itsuki_nishimura.webp?v=aa692805"
         }
       ]
     },
