@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ハロプロメンバーカラークイズ</title>
+    <meta property="og:type" content="website"><meta property="og:site_name" content="ハロプロ メンカラクイズ"><meta property="og:locale" content="ja_JP"><meta property="og:url" content="https://blue18black.github.io/member-color/">
+    <meta property="og:title" content="ハロプロ メンカラクイズ"><meta property="og:description" content="ハロー！プロジェクトのメンバーカラーを当てるクイズ。メンバー情報は毎日自動で更新。">
+    <meta property="og:image" content="https://blue18black.github.io/member-color/images/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="images/app/192.png"><link rel="apple-touch-icon" href="images/app/apple.png"><link rel="manifest" href="manifest.webmanifest">
+    <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="メンカラクイズ">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -59,5 +64,14 @@
 
 <script src="script.js"></script>
 
+<script>
+/* 全画面とダウンロード（画面には何も出さない）。スマホで、最初に画面を押したときと、始めるボタンを押したときに全画面にする。
+   LINE などのアプリの中で開いた画面では、表示が乱れることがあるので使わない。iPhone の Safari は対応していないことがある */
+if (!/\bLine\/|FBAN|FBAV|Instagram|Twitter|; wv\)/i.test(navigator.userAgent) && document.documentElement.requestFullscreen && matchMedia('(pointer:coarse)').matches) {
+  let first = true;
+  addEventListener('click', e => { if (document.fullscreenElement || matchMedia('(display-mode:fullscreen)').matches || !first && !e.target.closest?.('.group-card')) return; first = false; document.documentElement.requestFullscreen({ navigationUI:'hide' }).catch(() => {}); }, true);
+}
+if ('serviceWorker' in navigator && isSecureContext && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js', { updateViaCache:'none' }).catch(e => console.warn('ダウンロードの準備ができませんでした', e));
+</script>
 </body>
 </html>
