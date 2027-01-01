@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:54:23.210Z",
+  "updatedAt": "2027-01-01T01:47:33.658Z",
   "theme": {
     "primary": "#0080cb",
     "secondary": null
@@ -8,7 +8,7 @@
     {
       "id": "morning",
       "slug": "morningmusume",
-      "name": "モーニング娘。'26",
+      "name": "モーニング娘。'27",
       "image": "images/auto/group_morning.webp?v=8f0194f8",
       "colors": {
         "primary": "#d92c1b",
@@ -180,7 +180,7 @@
       "id": "juice",
       "slug": "juicejuice",
       "name": "Juice=Juice",
-      "image": "images/auto/group_juice.webp?v=aa59fc9e",
+      "image": "images/auto/group_juice.webp?v=a6b750d7",
       "colors": {
         "primary": "#7263aa",
         "secondary": "#edeaf6"
@@ -191,77 +191,77 @@
           "name": "段原瑠々",
           "color": "オレンジ",
           "code": "#fc4c02",
-          "image": "images/auto/juice_ruru_dambara.webp?v=a2b3daa4"
+          "image": "images/auto/juice_ruru_dambara.webp?v=410a7f95"
         },
         {
           "id": "rei_inoue",
           "name": "井上玲音",
           "color": "ホワイト",
           "code": "#ffffff",
-          "image": "images/auto/juice_rei_inoue.webp?v=fad44cf2"
+          "image": "images/auto/juice_rei_inoue.webp?v=05f2eb52"
         },
         {
           "id": "yume_kudou",
           "name": "工藤由愛",
           "color": "ピンク",
           "code": "#f57eb6",
-          "image": "images/auto/juice_yume_kudou.webp?v=7e8e4fb4"
+          "image": "images/auto/juice_yume_kudou.webp?v=4e12db7b"
         },
         {
           "id": "riai_matsunaga",
           "name": "松永里愛",
           "color": "ロイヤルブルー",
           "code": "#0033a0",
-          "image": "images/auto/juice_riai_matsunaga.webp?v=33651adc"
+          "image": "images/auto/juice_riai_matsunaga.webp?v=e7df9ba1"
         },
         {
           "id": "ichika_arisawa",
           "name": "有澤一華",
           "color": "ライトブルー",
           "code": "#b9d9eb",
-          "image": "images/auto/juice_ichika_arisawa.webp?v=9dba53c8"
+          "image": "images/auto/juice_ichika_arisawa.webp?v=90cf41b2"
         },
         {
           "id": "risa_irie",
           "name": "入江里咲",
           "color": "ライトパープル",
           "code": "#c1a7e2",
-          "image": "images/auto/juice_risa_irie.webp?v=55834e3f"
+          "image": "images/auto/juice_risa_irie.webp?v=670073cd"
         },
         {
           "id": "kisaki_ebata",
           "name": "江端妃咲",
           "color": "デイジー",
           "code": "#fdda24",
-          "image": "images/auto/juice_kisaki_ebata.webp?v=cb831090"
+          "image": "images/auto/juice_kisaki_ebata.webp?v=42885044"
         },
         {
           "id": "sakura_ishiyama",
           "name": "石山咲良",
           "color": "パープル",
           "code": "#582c83",
-          "image": "images/auto/juice_sakura_ishiyama.webp?v=e0eaa403"
+          "image": "images/auto/juice_sakura_ishiyama.webp?v=0c638cc3"
         },
         {
           "id": "akari_endo",
           "name": "遠藤彩加里",
           "color": "ミントグリーン",
           "code": "#00c7b1",
-          "image": "images/auto/juice_akari_endo.webp?v=bfc27bd5"
+          "image": "images/auto/juice_akari_endo.webp?v=a1b73bcf"
         },
         {
           "id": "mifu_kawashima",
           "name": "川嶋美楓",
           "color": "ピュアレッド",
           "code": "#e70033",
-          "image": "images/auto/juice_mifu_kawashima.webp?v=df2a8790"
+          "image": "images/auto/juice_mifu_kawashima.webp?v=98c7dc7c"
         },
         {
           "id": "niina_hayashi",
           "name": "林仁愛",
           "color": "ブライトグリーン",
           "code": "#00b140",
-          "image": "images/auto/juice_niina_hayashi.webp?v=07e6509f"
+          "image": "images/auto/juice_niina_hayashi.webp?v=a5f48931"
         }
       ]
     },
